@@ -142,6 +142,10 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
 .media-shot { display: block; margin: 0 0 16px; }
 .media-shot img { width: 100%; height: auto; border-radius: 6px; }
 
+.award-photo { margin: 0 0 22px; max-width: 360px; }
+.award-photo img { width: 100%; height: auto; border-radius: 8px; }
+.award-photo figcaption { margin-top: 8px; font-size: 14.5px; color: var(--muted); }
+
 /* Publications */
 .refs { list-style: none; padding: 0; margin: 0; counter-reset: none; }
 .refs li { padding: 10px 0 10px 16px; border-left: 2px solid var(--rule); margin-bottom: 8px; max-width: 72ch; font-size: 16px; }
@@ -769,8 +773,12 @@ footer { margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--rule);
     <section class="sec" id="awards">
       <h2>Awards and scholarships</h2>
       <div class="body">
+        <figure class="award-photo">
+          <img src="images/award-ifsp-egressos.jpg" alt="Danielle receiving the Egressos que Inspiram award certificate at the Federal Institute of São Paulo" width="610" height="813" loading="lazy">
+          <figcaption>Receiving the Egressos que Inspiram award at IFSP, December 2026.</figcaption>
+        </figure>
         <ul class="rows">
-          <li><span>Inspiring Alumni Award (Egressos que Inspiram)<span class="sub">Federal Institute of São Paulo (IFSP). Tribute to one of the most outstanding students in the institution's history.</span></span><span class="when">Dec 2026</span></li>
+          <li><span>Inspiring Alumni Award (Egressos que Inspiram)<span class="sub">Federal Institute of São Paulo (IFSP). The first woman in the institution's history to receive this award, a tribute to its most outstanding alumni.</span></span><span class="when">Dec 2026</span></li>
           <li><span>Finalist, 13th Technology and Development Metro-Railway Award<span class="sub">AEAMESP</span></span><span class="when">2026</span></li>
           <li><span>Best and Largest Works Award (Melhores e Maiores Obras)<span class="sub">Instituto de Engenharia, with INGENIA Engenharia. Line 2-Green expansion, Vila Prudente to Penha, São Paulo Metro.</span></span><span class="when">2024</span></li>
           <li><span>Graduate research scholarship and full tuition waiver<span class="sub">CAPES and ITA</span></span><span class="when">2025 to present</span></li>
